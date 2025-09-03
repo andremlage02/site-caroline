@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-de-fundo-header: #efede8;
+    --cor-de-fundo-corpo: #DCD7C9;
+    --cor-fonte-principal: black;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.redes__link img {
+    max-height: 25px;
+    width: auto;
+    text-decoration: none;
+}
+
+.cabecalho {
+    display: flex;
+    align-content: stretch;
+    padding: 1%;
+    gap: 80px;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    max-height: fit-content;
+    ;
+    text-decoration: none;
+    background-color: var(--cor-de-fundo-header);
+}
+
+.cabecalho__menu {
+    display: flex;
+    gap: 30px;
+}
+
+.cabecalho__menu__link {
+    text-decoration: none;
+    color: var(--cor-fonte-principal);
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.lista__redes {
+    display: flex;
+    gap: 30px;
+    height: 10%;
+    align-items: right;
+    justify-items: right;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+
+
+.nome__carol {
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 110%;
+
+}
+
+.imagem__mulher {
+    background-image: url(./img/logo-mulher-ao-fundo.webp);
+    height: 700px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.corpo {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 40px;
+    background-color: var(--cor-de-fundo-corpo);
+    color: var(--cor-fonte-principal);
+}
+
+.recursos{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.recursos__lista{
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+    align-content: center;
+    align-items: flex-start
+}
+
+.recursos__lista_item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: larger;
+    text-wrap: 40px;
+}
+
+.link__docontato{
+    text-decoration: none;
+    list-style-type: none;
+    color: var(--cor-fonte-principal);
+}
+
+.recurso_item_text{
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: large;
+    width: 300px;
+    text-align: center;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.recursos__lista_item img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo__sobre{
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: large;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.sobre{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding-left: 25%;
+    padding-right: 20%;
+    gap: 40px;
+}
+
+.sobre__carol{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    gap: 40px;
+}
+
+.sobre img{
+    height: 600px;
+    width: 500px;
+    border-radius: 3%;
+    object-fit: cover;
+}
+
+.texto__sobrecarol{
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: 26px;
+    text-justify: distribute-all-lines;
+}
+
+.galeria{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fotos__linhaum img {
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+    padding-top: 40px;
+}
+
+.fotos__linhadois img {
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.titulos {
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.contato{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 40px;
+}
+
+.lista__redes_contato{
+    gap: 40px;
+    display: flex;
+    padding-top: 30px;
+    align-items: center;
+    justify-content: center;
+    max-height: 25px;
+    width: auto;
+    text-decoration: none;
+}
+
+.lista__redes_contato img{
+    display: flex;
+    max-height: 40px;
+    width: auto;
+    text-decoration: none;
+    border-radius: 0;
+}
+
+.recursos__lista_item_Whats {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 40px;
+    max-height: 40px;
+    gap: 40px;
+    text-decoration: none;
+}
+
+.recursos__lista_item_Whats img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   height: 70px;
+    width: 70px;
+    object-fit: cover;
+}
+
+.rodape {
+    background-color: var(--cor-de-fundo-header);
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+    align-items: center;
+    gap: 40px;
+}
+
+.lista__contatos {
+    display: flex;
+    padding-top: 40px;
+    gap: 40px;
+    height: 10%;
+    align-items: right;
+    justify-items: right;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.contatos__link {
+    text-decoration: none;
+    color: var(--cor-fonte-principal);
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.contatos__link{
+    max-height: 25px;
+    width: auto;
+    text-decoration: none;
+}
+
+.rodape__AL {
+    text-decoration: none;
+    color: var(--cor-fonte-principal);
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.mapa{
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: larger;
+    text-wrap: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+}
